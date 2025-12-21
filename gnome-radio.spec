@@ -6,6 +6,11 @@ License:        GPLv3+
 URL:            https://people.gnome.org/~ole/%{name}
 Source:         https://download.gnome.org/sources/gnome-radio/14.0/gnome-radio-%{version}.tar.xz
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:  pkgconfig(gtk+-3.0)
 BuildRequires:  pkgconfig(pango)
 BuildRequires:  pkgconfig(champlain-0.12)
